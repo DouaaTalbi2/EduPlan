@@ -1,0 +1,23 @@
+{%extends "base.html"%}
+
+{%block title%} Détail du cours {%endblock title%}
+
+{%block content%}
+
+<div class="card shadow-sm border-success mx-auto" style="max-width: 800px;">
+  <div class="card-header bg-success text-white">
+    <h4 class="mb-0">{{cour.titre}}</h4>
+  </div>
+  <div class="card-body">
+    <p class="card-text">{{ cour.description }}</p>
+    <hr>
+    <p><strong>Professeur:</strong> {{cour.professeur}}</p>
+    <p><strong>Classe:</strong> {{cour.classe}}</p>
+    <p><strong>Date début:</strong> {{cour.date_debut}}</p>
+  </div>
+  <div class="card-footer bg-white">
+    <a href="/cours" class="btn btn-success btn-sm">← Retour à la liste</a>
+  </div>
+</div>
+
+{%endblock content%}

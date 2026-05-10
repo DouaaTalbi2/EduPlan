@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduPlan - Gestion des cours</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    {% load static %}
+</head>
+<body>
+    <div class="position-relative vh-100 d-flex align-items-center justify-content-center text-center"
+         style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+         url('{% static 'images/home.jpg' %}') center/cover no-repeat;">
+        
+        <div class="position-relative px-3">
+            <h1 class="display-1 fw-bold text-white mb-3">EduPlan</h1>
+            <p class="lead text-white fs-3 mb-4">La plateforme intelligente de gestion des cours</p>
+            
+            <div class="d-flex flex-wrap gap-3 justify-content-center">
+                <a href="/cours" class="btn btn-success btn-lg px-4 py-2 rounded-pill">Étudiant / Professeur</a>
+                <a href="/admin" class="btn btn-outline-light btn-lg px-4 py-2 rounded-pill"> Admin</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
